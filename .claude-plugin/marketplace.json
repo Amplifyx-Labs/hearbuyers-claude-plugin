@@ -5,13 +5,13 @@
     "url": "https://hearbuyers.com"
   },
   "metadata": {
-    "description": "HearBuyers for Claude: Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you."
+    "description": "HearBuyers for Claude: Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted from Claude."
   },
   "plugins": [
     {
       "name": "hearbuyers",
       "source": "./plugins/hearbuyers",
-      "description": "Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you.",
+      "description": "Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted from Claude.",
       "version": "1.1.0",
       "category": "sales",
       "keywords": [
