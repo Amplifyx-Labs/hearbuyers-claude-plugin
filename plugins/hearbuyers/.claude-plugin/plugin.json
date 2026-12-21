@@ -1,5 +1,6 @@
 {
   "name": "hearbuyers",
+  "displayName": "HearBuyers",
   "version": "1.1.0",
   "description": "Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you.",
   "author": {
