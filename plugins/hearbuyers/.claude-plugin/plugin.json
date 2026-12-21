@@ -1,0 +1,25 @@
+{
+  "name": "hearbuyers",
+  "version": "1.1.0",
+  "description": "Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you.",
+  "author": {
+    "name": "AmplifyX Labs",
+    "url": "https://hearbuyers.com"
+  },
+  "homepage": "https://hearbuyers.com/docs/mcp",
+  "license": "MIT",
+  "keywords": [
+    "hearbuyers",
+    "reddit",
+    "x",
+    "leads",
+    "social listening",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://hearbuyers.com/privacy",
+  "repository": "https://github.com/Amplifyx-Labs/hearbuyers-claude-plugin",
+  "documentationUrl": "https://hearbuyers.com/docs/mcp",
+  "termsOfServiceUrl": "https://hearbuyers.com/terms",
+  "supportUrl": "https://github.com/Amplifyx-Labs/hearbuyers-claude-plugin/issues"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hearbuyers": {
+      "type": "http",
+      "url": "https://api.hearbuyers.com/mcp"
+    }
+  }
+}

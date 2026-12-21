@@ -1,0 +1,27 @@
+{
+  "name": "hearbuyers",
+  "owner": {
+    "name": "AmplifyX Labs",
+    "url": "https://hearbuyers.com"
+  },
+  "metadata": {
+    "description": "HearBuyers for Claude: Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you."
+  },
+  "plugins": [
+    {
+      "name": "hearbuyers",
+      "source": "./plugins/hearbuyers",
+      "description": "Find people on Reddit and X asking for what you sell, triage them, and draft replies, from Claude. Nothing is posted for you.",
+      "version": "1.1.0",
+      "category": "sales",
+      "keywords": [
+        "hearbuyers",
+        "reddit",
+        "x",
+        "leads",
+        "social listening",
+        "mcp"
+      ]
+    }
+  ]
+}
