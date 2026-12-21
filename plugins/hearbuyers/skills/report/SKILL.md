@@ -1,6 +1,6 @@
 ---
 name: report
-description: A short HearBuyers report: buyers found, replied and won, and brand mentions and share of voice.
+description: "A short HearBuyers report: buyers found, replied and won, and brand mentions and share of voice."
 argument-hint: "[days, default 7]"
 ---
 

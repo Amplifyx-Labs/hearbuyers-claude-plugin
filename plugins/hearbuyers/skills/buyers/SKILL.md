@@ -1,6 +1,6 @@
 ---
 name: buyers
-description: Triage the newest HearBuyers matches: read the strongest, say why each fits, and draft replies for the best (drafts only).
+description: "Triage the newest HearBuyers matches: read the strongest, say why each fits, and draft replies for the best (drafts only)."
 argument-hint: "[optional focus, e.g. 'reddit only' or 'last 3 days']"
 ---
 

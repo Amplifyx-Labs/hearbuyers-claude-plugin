@@ -1,6 +1,6 @@
 ---
 name: listen
-description: Review what a HearBuyers project listens for and suggest changes, then apply the ones the user approves.
+description: "Review what a HearBuyers project listens for and suggest changes, then apply the ones the user approves."
 ---
 
 Review the project's listeners with the user.
